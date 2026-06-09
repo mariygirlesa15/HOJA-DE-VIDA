@@ -1,0 +1,135 @@
+body{
+    margin: 0;
+    padding: 0;
+    background:#706191;
+    }
+
+
+.name {
+    width: 100%;
+    height: 250px;
+    background: #8f7bc7;
+    transform: skewY(-4deg);
+    }
+
+
+{color: rgb(66, 123, 197);}
+
+
+body{background: rgb(250, 244, 244);}   
+
+
+.name   .roca {
+        width: 50%;
+        height: 50%;
+        position: absolute;
+        left: 25%;
+        }
+
+.name   .roca .p1 {
+        color: #000000;
+        font-family:'Playfair Display', serif;
+        font-weight:bolder ;
+        font-size: 65px;
+        transform: skewY(5deg);
+        } 
+
+.name   .roca .p2 {
+        color: #000000;
+        font-family:'Playfair Display', serif;
+        font-size: 35px;
+        transform: skewY(5deg);
+        }         
+
+.name   .roca .p3 {
+        color: #000000;
+        font-family:'Playfair Display', serif;
+        font-size: 35px;
+        transform: skewY(5deg);
+        }         
+
+
+.name .img { 
+        position: absolute;
+        top: 25%;
+        right: 5%;
+        width: 120px;
+        height: 170px;
+        border-radius: 100%;
+        transform: skewY(5deg);
+        overflow: hidden;
+        }
+
+
+.name .img img {
+            width: 120px;   
+            height: 170px;     
+            }
+    
+
+    .info {
+        
+        width: 90%;
+        height: auto;
+        background:#8f7bc7;
+        margin: 5% auto ;
+        padding: 20px ;
+         border-radius: 20px;
+    }
+
+
+    .info .tituloseccion { 
+        color: #a4b0f5;
+        font-family:'Playfair Display' sans-serif; 
+        font-size: xx-large;
+        text-align: center;
+        font-weight: bolder;
+        border-bottom: 3px #475fe6 dashed;
+    }
+
+
+.info .tituloinfo {
+    color:#000000 ;
+    font-family:'Playfair Display'sans-serif;
+    font-weight: bolder;
+    font-size: large;
+}
+
+
+    .info .infoinfo {
+    color:#000000 ;
+    font-family:'Playfair Display'sans-serif;
+    font-weight:normal;
+    font-size: large;
+}
+
+
+.info span {
+    display: inline-block;
+    width: auto;
+    height: auto;
+    padding-left: 1%;
+    padding-right: 1% ;
+    background: #9138e4;
+    color: #ffffff;
+    font-family: 'Playfair Display' sans-serif;
+    border-radius: 5PX;
+}
+
+footer{
+    background:#8f7bc7;
+    width: 100%;
+    height: 200px;
+    position: absolute;
+    
+}
+
+.fa-brands {
+    font-size: 50px;
+    margin-left: 20px;
+    color: #475fe6;
+    padding-top: 70px;
+
+}
+
+
